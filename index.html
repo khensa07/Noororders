@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Noor Orders">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#faf6ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1714" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>Noor Collections</title>
+<style>
+:root{color-scheme:light dark;--bg:#faf6ef;--card:#fff;--text:#2e211a;--muted:#7a6a5f;--line:#e8ddcd;--brown:#6b4a35;--head:#6b4a35;--gold:#b8935a;
+--green:#1f6b3a;--gbg:#e3f3e7;--red:#a8281f;--rbg:#fbe6e3;--amber:#85540a;--abg:#fdefd0;--grey:#5f5750;--ybg:#eeeae5}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1714;--card:#29221d;--text:#f3ebe1;--muted:#b7a99c;--line:#43382f;--brown:#8a6248;--head:#e3c392;
+--green:#8fdca6;--gbg:#1e3a28;--red:#ff9d93;--rbg:#48211d;--amber:#f3c56b;--abg:#423012;--grey:#cfc6be;--ybg:#3a332e}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0 auto;max-width:640px;background:var(--bg);color:var(--text);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+padding:calc(env(safe-area-inset-top) + 14px) calc(env(safe-area-inset-right) + 14px) calc(env(safe-area-inset-bottom) + 32px) calc(env(safe-area-inset-left) + 14px)}
+h1,h2,h3{font-family:Georgia,serif;color:var(--head);margin:0}
+h1{font-size:28px}h2{font-size:19px;margin-bottom:10px}
+#sub{color:var(--muted);font-size:14px;margin:2px 0 12px}#sub.err{color:var(--red);font-weight:600}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:14px}
+button,.btn{font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;min-height:48px;padding:10px 14px;border:1px solid var(--gold);border-radius:12px;background:var(--card);color:var(--text);cursor:pointer;touch-action:manipulation;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.primary,nav .on,.filters .on{background:var(--brown);border-color:var(--brown);color:#fff}
+nav button{font-size:14px;padding:8px 4px}
+.full{width:100%;margin-top:12px}
+.danger{color:var(--red);border-color:var(--red)}.danger.armed{background:var(--rbg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px;overflow-wrap:anywhere}
+label{display:block;font-size:14px;color:var(--muted);margin-top:10px}
+input,select,textarea{display:block;width:100%;min-width:0;min-height:48px;margin-top:4px;padding:10px 12px;font-family:inherit;font-size:16px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;-webkit-appearance:none;appearance:none;text-align:left}
+input::-webkit-date-and-time-value{text-align:left}
+select{-webkit-appearance:menulist;appearance:menulist}
+textarea{min-height:110px}
+input[type=checkbox]{-webkit-appearance:checkbox;appearance:checkbox;width:26px;height:26px;min-height:0;margin:0;accent-color:var(--brown)}
+label.check{display:flex;align-items:center;gap:10px;min-height:48px;font-size:16px;color:var(--text)}
+.work{display:flex;gap:12px;width:100%;text-align:left;justify-content:flex-start;align-items:flex-start;border-color:var(--line);border-radius:16px;margin-bottom:12px;font-weight:400;padding:12px;overflow-wrap:anywhere}
+.thumb{width:64px;height:64px;flex:none;border-radius:10px;object-fit:cover;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:30px}
+.info{flex:1;min-width:0}.info b{display:block;font:700 18px Georgia,serif}
+.muted{color:var(--muted);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{display:inline-block;padding:3px 10px;border-radius:99px;font-size:13px;font-weight:600;background:var(--ybg);color:var(--grey)}
+.green{background:var(--gbg);color:var(--green)}.red{background:var(--rbg);color:var(--red)}.amber{background:var(--abg);color:var(--amber)}
+.photo{display:block;width:100%;max-height:420px;object-fit:contain;border-radius:12px;margin-bottom:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}
+.mat{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:8px 0}
+.mat>div{flex:1;min-width:0}.mat button{width:48px;padding:0;flex:none}
+.total{display:flex;justify-content:space-between;gap:10px;margin-top:10px;font-weight:600}
+.total.pend{font-size:19px}.t-red{color:var(--red)}.t-green{color:var(--green)}
+.sums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.sums .card{margin:0;padding:10px 6px;text-align:center}.sums b{display:block;font:700 clamp(14px,4.2vw,20px) Georgia,serif;margin-top:4px}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.done{opacity:.55}.done .strike{text-decoration:line-through}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}.head .chip{flex:none}
+.msg{color:var(--red);font-size:14px;margin-top:8px}.msg:empty{display:none}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+<h1>Noor Collections</h1>
+<div id="sub" role="status">Order organizer · saved on this phone</div>
+<nav>
+<button data-tab="works">Dress works</button>
+<button data-tab="meet">Customer meetings</button>
+<button data-tab="money">Money</button>
+</nav>
+</header>
+<main id="main"></main>
+<script>
+(()=>{
+'use strict';
+const KEY='noor-orders-v1', SUB='Order organizer · saved on this phone';
+const STATUS=['New','Cutting','Stitching','Finishing','Ready','Delivered'];
+const $=(s,r=document)=>r.querySelector(s);
+const main=$('#main');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+const num=v=>{const n=parseFloat(String(v??'').replace(/[,₹\s]/g,''));return isFinite(n)&&n>0?n:0};
+const paise=n=>Math.round(n*100)/100;
+const rs=n=>'₹'+paise(n).toLocaleString('en-IN',{maximumFractionDigits:2});
+
+/* ---------- data ---------- */
+function clean(d){
+  if(!d||!Array.isArray(d.works)||!Array.isArray(d.meetings))throw new Error('bad file');
+  const str=v=>typeof v==='string'?v:'';
+  const id=v=>/^[a-z0-9]+$/i.test(v)?v:uid();
+  return{
+    works:d.works.filter(Boolean).map(w=>({id:id(w.id),name:str(w.name),phone:str(w.phone),item:str(w.item),
+      date:/^\d{4}-\d\d-\d\d$/.test(w.date)?w.date:'',status:STATUS.includes(w.status)?w.status:'New',measured:!!w.measured,
+      photo:/^data:image\/(jpeg|png);base64,[A-Za-z0-9+\/=]+$/.test(w.photo)?w.photo:'',
+      materials:(Array.isArray(w.materials)?w.materials:[]).filter(Boolean).map(m=>({id:id(m.id),name:str(m.name),price:num(m.price),m:num(m.m)})),
+      stitch:num(w.stitch),received:num(w.received),notes:str(w.notes)})),
+    meetings:d.meetings.filter(Boolean).map(m=>({id:id(m.id),name:str(m.name),at:str(m.at),purpose:str(m.purpose),done:!!m.done}))
+  };
+}
+let data={works:[],meetings:[]}, loadError='';
+try{
+  const raw=localStorage.getItem(KEY);
+  if(raw){
+    try{data=clean(JSON.parse(raw))}
+    catch(e){localStorage.setItem(KEY+'-damaged',raw);loadError='saved data could not be read – restore a backup'}
+  }
+}catch(e){loadError='this browser is blocking storage – nothing will be saved'}
+function header(msg){const s=$('#sub');s.textContent=msg||SUB;s.classList.toggle('err',!!msg)}
+function save(){
+  try{localStorage.setItem(KEY,JSON.stringify(data));header('')}
+  catch(e){header('phone storage is full – download a backup')}
+}
+
+/* ---------- helpers ---------- */
+const matCost=m=>paise(m.price*m.m);
+const matTotal=w=>paise(w.materials.reduce((a,m)=>a+matCost(m),0));
+const total=w=>paise(matTotal(w)+w.stitch);
+const pending=w=>Math.max(0,paise(total(w)-w.received));
+const dayNo=d=>Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5;
+const parseDay=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const daysTo=d=>dayNo(d)-dayNo(new Date());
+const niceDate=s=>s?parseDay(s).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}):'No date';
+const chip=(text,c='')=>`<span class="chip ${c}">${text}</span>`;
+function countdown(w){
+  if(w.status==='Delivered')return chip('Delivered','green');
+  if(!w.date)return chip('No delivery date');
+  const n=daysTo(parseDay(w.date)), s=Math.abs(n)===1?'day':'days';
+  if(n<0)return chip(`${-n} ${s} overdue`,'red');
+  if(n===0)return chip('Due today','red');
+  return chip(`${n} ${s} left`,n<=3?'amber':'');
+}
+/* A dress with nothing charged and nothing received has no price yet, so it is not called "Paid". */
+const payChip=(w,tick='')=>pending(w)>0?chip('Pending '+rs(pending(w)),'red'):total(w)>0||w.received>0?chip('Paid'+tick,'green'):chip('No price yet');
+const work=()=>data.works.find(w=>w.id===openId);
+
+/* ---------- views ---------- */
+let tab='works', openId=null, filter='all', restoreData=null;
+
+function render(){
+  document.querySelectorAll('nav button').forEach(b=>{const on=b.dataset.tab===tab;b.classList.toggle('on',on);b.setAttribute('aria-current',on)});
+  if(tab==='works'&&openId&&work())detail(work());
+  else if(tab==='works')list();
+  else if(tab==='meet')meetings();
+  else money();
+}
+
+function list(){
+  const key=w=>(w.status==='Delivered'?'1':'0')+(w.date||'9999');
+  const cards=[...data.works].sort((a,b)=>key(a).localeCompare(key(b))).map(w=>`
+  <button class="work" data-act="open" data-id="${w.id}">
+    ${w.photo?`<img class="thumb" src="${w.photo}" alt="">`:'<span class="thumb">👗</span>'}
+    <span class="info"><b>${esc(w.name)||'No name'}</b>${esc(w.item)}<span class="muted" style="display:block">Delivery: ${niceDate(w.date)}</span>
+    <span class="chips">${countdown(w)}${w.measured?chip('Measured','green'):chip('Not measured','red')}${chip(w.status)}${payChip(w)}</span></span>
+  </button>`).join('');
+  main.innerHTML=`
+  <form class="card" id="newWork">
+    <h2>New dress work</h2>
+    <label>Customer name<input name="name" autocomplete="off"></label>
+    <label>Dress / item<input name="item" autocomplete="off"></label>
+    <label>Delivery date<input name="date" type="date"></label>
+    <div class="msg" role="alert"></div>
+    <button class="primary full">Add dress work</button>
+  </form>
+  ${cards||'<p class="muted">No dress works yet. Add your first one above.</p>'}
+  <section class="card">
+    <h2>Backup</h2>
+    <div class="muted">Your orders are kept only on this phone. Download a backup often.</div>
+    <button class="full" data-act="backup">Download backup</button>
+    <button class="full" data-act="pickRestore">Restore backup</button>
+    <input type="file" id="restoreFile" accept=".json,application/json" hidden>
+    <div class="msg" id="restoreMsg" role="alert"></div>
+    <button class="full danger" data-act="doRestore" id="doRestore" hidden></button>
+  </section>`;
+}
+
+function photoBox(w){
+  return `<h2>Picture</h2>${w.photo?`<img class="photo" src="${w.photo}" alt="Dress picture">
+  <div class="row"><button data-act="pickPhoto">Change</button><button class="danger" data-act="removePhoto">Remove</button></div>`
+  :'<button class="full" data-act="pickPhoto">Add picture</button>'}
+  <input type="file" id="photoFile" accept="image/*" hidden><div class="msg" id="photoMsg" role="alert"></div>`;
+}
+function matList(w){
+  return (w.materials.map(m=>`<div class="mat"><div><b>${esc(m.name)}</b><div class="muted">${m.m} m × ${rs(m.price)}</div></div>
+  <b>${rs(matCost(m))}</b><button class="danger" data-act="delMat" data-id="${m.id}" aria-label="Remove ${esc(m.name)}">✕</button></div>`).join('')
+  ||'<div class="muted">No materials added yet.</div>')+`<div class="total"><span>Materials total</span><span>${rs(matTotal(w))}</span></div>`;
+}
+function totals(w){
+  const p=pending(w), extra=paise(w.received-total(w));
+  return `<div class="total"><span>Total dress cost</span><span>${rs(total(w))}</span></div>`+
+  (p>0?`<div class="total pend t-red"><span>Pending</span><span>${rs(p)}</span></div>`
+  :`<div class="total pend t-green"><span>Nothing pending ✓</span></div>${extra>0?`<div class="muted">${rs(extra)} received above the total</div>`:''}`);
+}
+function links(w){
+  let ph=w.phone.replace(/\D/g,'').replace(/^0+/,'');
+  if(ph.length===10)ph='91'+ph;
+  const text=`Hi ${w.name}, this is Noor Collections. Your ${w.item||'dress'} will be ready on ${w.date?niceDate(w.date):'(date to be confirmed)'}. Balance to pay: ${rs(pending(w))}. Thank you!`;
+  const tel=w.phone.replace(/[^\d+]/g,'');
+  return ph?`<a class="btn primary full" href="https://wa.me/${ph}?text=${encodeURIComponent(text)}" target="_blank" rel="noopener">WhatsApp customer</a>
+  <a class="btn full" href="tel:${tel}">Call</a>`
+  :`<button class="full" data-act="noPhone">WhatsApp customer</button><button class="full" data-act="noPhone">Call</button><div class="msg" id="phoneMsg" role="alert"></div>`;
+}
+
+function detail(w){
+  const f=(label,k,extra='')=>`<label>${label}<input data-f="${k}" value="${esc(w[k])}" autocomplete="off" ${extra}></label>`;
+  main.innerHTML=`
+  <button data-act="back" style="margin-bottom:12px">← All dress works</button>
+  <section class="card" id="photoBox">${photoBox(w)}</section>
+  <section class="card"><h2>Basic details</h2>
+    ${f('Customer name','name')}${f('Phone','phone','type="tel" inputmode="tel"')}${f('Dress / item','item')}${f('Delivery date','date','type="date"')}
+    <label>Status<select data-f="status">${STATUS.map(s=>`<option${s===w.status?' selected':''}>${s}</option>`).join('')}</select></label>
+    <label class="check"><input type="checkbox" data-f="measured"${w.measured?' checked':''}>Measurement taken</label>
+  </section>
+  <section class="card"><h2>Materials used</h2>
+    <div id="mats">${matList(w)}</div>
+    <form id="newMat">
+      <label>Material name<input name="name" autocomplete="off"></label>
+      <div class="row"><label>Price for 1 metre (₹)<input name="price" inputmode="decimal" autocomplete="off"></label>
+      <label>Metres used<input name="m" inputmode="decimal" autocomplete="off"></label></div>
+      <div class="total"><span>Cost</span><span id="live">₹0</span></div>
+      <div class="msg" role="alert"></div>
+      <button class="primary full">Add material</button>
+    </form>
+  </section>
+  <section class="card"><h2>Charges and payment</h2>
+    <label>Stitching charge (₹)<input data-f="stitch" inputmode="decimal" value="${w.stitch||''}" autocomplete="off"></label>
+    <label>Received so far (₹)<input data-f="received" inputmode="decimal" value="${w.received||''}" autocomplete="off"></label>
+    <div id="totals">${totals(w)}</div>
+  </section>
+  <section class="card"><h2>Notes</h2>
+    <textarea data-f="notes" placeholder="Design, fabric, blouse style" aria-label="Notes">${esc(w.notes)}</textarea>
+    <div id="links">${links(w)}</div>
+    <button class="full danger" data-act="delete" data-kind="works" data-id="${w.id}">Delete this work</button>
+  </section>`;
+}
+
+const localMin=d=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,16);
+function meetings(){
+  const now=localMin(new Date());
+  const rank=m=>m.done?2:m.at<now?1:0;
+  const cards=[...data.meetings].sort((a,b)=>rank(a)-rank(b)||(rank(a)?b.at.localeCompare(a.at):a.at.localeCompare(b.at))).map(m=>{
+    const d=new Date(m.at), ok=!isNaN(d);
+    let c='';
+    if(!m.done&&ok){const n=daysTo(d);c=m.at<now?chip('Missed','red'):n===0?chip('Today','amber'):n===1?chip('Tomorrow'):''}
+    return `<div class="card${m.done?' done':''}">
+      <div class="head"><h3 class="strike">${esc(m.name)}</h3>${c}</div>
+      <div class="strike">${ok?d.toLocaleString('en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true}):'No time'}</div>
+      ${m.purpose?`<div class="muted strike">${esc(m.purpose)}</div>`:''}
+      <div class="row" style="margin-top:10px"><button data-act="toggle" data-id="${m.id}">${m.done?'Undo':'Mark done'}</button>
+      <button class="danger" data-act="delete" data-kind="meetings" data-id="${m.id}">Delete</button></div></div>`}).join('');
+  main.innerHTML=`
+  <form class="card" id="newMeet">
+    <h2>Add a meeting</h2>
+    <label>Customer name<input name="name" autocomplete="off"></label>
+    <label>Date and time<input name="at" type="datetime-local"></label>
+    <label>Purpose (optional)<input name="purpose" placeholder="fitting" autocomplete="off"></label>
+    <div class="msg" role="alert"></div>
+    <button class="primary full">Add meeting</button>
+  </form>${cards||'<p class="muted">No meetings yet.</p>'}`;
+}
+
+function money(){
+  const sum=fn=>rs(data.works.reduce((a,w)=>a+fn(w),0));
+  const shown=data.works.filter(w=>filter==='all'||pending(w)>0).sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));
+  main.innerHTML=`
+  <div class="sums"><div class="card"><span class="muted">Total dress cost</span><b>${sum(total)}</b></div>
+  <div class="card"><span class="muted">Received</span><b class="t-green">${sum(w=>w.received)}</b></div>
+  <div class="card"><span class="muted">Pending from customers</span><b class="t-red">${sum(pending)}</b></div></div>
+  <div class="filters"><button data-act="filter" data-v="all" class="${filter==='all'?'on':''}">All dresses</button>
+  <button data-act="filter" data-v="pending" class="${filter==='pending'?'on':''}">Pending only</button></div>`+
+  (shown.map(w=>`<div class="card"><div class="head"><div><h3>${esc(w.name)||'No name'}</h3>${esc(w.item)}</div>${payChip(w,' ✓')}</div>
+    <div class="muted" style="margin-top:8px">Materials ${rs(matTotal(w))} + Stitching ${rs(w.stitch)} = ${rs(total(w))}</div>
+    <div class="muted">Received: ${rs(w.received)}</div>
+    ${pending(w)>0?`<form class="pay" data-id="${w.id}"><label>Payment received ₹<div class="row"><input name="amt" inputmode="decimal" autocomplete="off"><button class="primary" style="flex:0 0 90px;margin-top:4px">Add</button></div></label><div class="msg" role="alert"></div></form>
+    <div class="row" style="margin-top:8px"><button data-act="paid" data-id="${w.id}">Fully paid</button><button data-act="open" data-id="${w.id}">Open details</button></div>`:''}
+  </div>`).join('')||`<p class="muted">${filter==='pending'?'Nothing pending ✓':'No dresses yet.'}</p>`);
+}
+
+/* ---------- events ---------- */
+const go=()=>{render();scrollTo(0,0)};
+function arm(btn){
+  if(btn.classList.contains('armed'))return true;
+  const label=btn.textContent;
+  btn.classList.add('armed');btn.textContent='Tap again to delete';
+  setTimeout(()=>{btn.classList.remove('armed');btn.textContent=label},3000);
+  return false;
+}
+async function backup(){
+  const d=localMin(new Date()).slice(0,10), name=`noor-orders-backup-${d}.json`, json=JSON.stringify(data);
+  const file=new File([json],name,{type:'application/json'});
+  /* The share sheet ("Save to Files") is more dependable than a download in an iPhone home-screen app. */
+  if(/iPhone|iPad/.test(navigator.userAgent)&&navigator.canShare&&navigator.canShare({files:[file]})){
+    try{await navigator.share({files:[file]});return}catch(e){if(e.name==='AbortError')return}
+  }
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(file);a.download=name;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+}
+function addPhoto(file,w){
+  const url=URL.createObjectURL(file), img=new Image();
+  const fail=()=>{const m=$('#photoMsg');if(m)m.textContent='Could not read that picture. Try another one.'};
+  img.onload=()=>{
+    const k=Math.min(1,700/Math.max(img.width,img.height)), c=document.createElement('canvas');
+    c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);
+    const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0,c.width,c.height);
+    w.photo=c.toDataURL('image/jpeg',.8);URL.revokeObjectURL(url);save();
+    if(openId===w.id&&tab==='works')$('#photoBox').innerHTML=photoBox(w);
+  };
+  img.onerror=()=>{URL.revokeObjectURL(url);fail()};
+  img.src=url;
+}
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.tab){tab=b.dataset.tab;openId=null;go();return}
+  const{act,id,kind,v}=b.dataset;
+  if(act==='open'){tab='works';openId=id;go()}
+  else if(act==='back'){openId=null;go()}
+  else if(act==='pickPhoto')$('#photoFile').click();
+  else if(act==='removePhoto'){const w=work();w.photo='';save();$('#photoBox').innerHTML=photoBox(w)}
+  else if(act==='delMat'){const w=work();w.materials=w.materials.filter(m=>m.id!==id);save();refresh(w)}
+  else if(act==='noPhone')$('#phoneMsg').textContent='Add a phone number first.';
+  else if(act==='delete'){if(!arm(b))return;data[kind]=data[kind].filter(x=>x.id!==id);save();if(kind==='works')openId=null;kind==='works'?go():render()}
+  else if(act==='toggle'){const m=data.meetings.find(x=>x.id===id);m.done=!m.done;save();render()}
+  else if(act==='filter'){filter=v;render()}
+  else if(act==='paid'){const w=data.works.find(x=>x.id===id);w.received=total(w);save();render()}
+  else if(act==='backup')backup();
+  else if(act==='pickRestore')$('#restoreFile').click();
+  else if(act==='doRestore'&&restoreData){data=restoreData;restoreData=null;save();go()}
+});
+
+function refresh(w){$('#mats').innerHTML=matList(w);$('#totals').innerHTML=totals(w);$('#links').innerHTML=links(w)}
+
+/* Fields save as you type; only the calculated parts are redrawn. */
+function field(e){
+  const t=e.target;
+  if(t.form&&t.form.id==='newMat'){$('#live').textContent=rs(num(t.form.price.value)*num(t.form.m.value));return}
+  const k=t.dataset.f, w=work();if(!k||!w)return;
+  w[k]=k==='measured'?t.checked:k==='stitch'||k==='received'?num(t.value):t.value;
+  save();
+  $('#totals').innerHTML=totals(w);$('#links').innerHTML=links(w);
+}
+document.addEventListener('input',field);
+document.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.id==='photoFile'){if(t.files[0])addPhoto(t.files[0],work());t.value=''}
+  else if(t.id==='restoreFile'){
+    const file=t.files[0];t.value='';if(!file)return;
+    file.text().then(s=>{
+      restoreData=clean(JSON.parse(s));
+      $('#restoreMsg').textContent=`This replaces everything on this phone with ${restoreData.works.length} dress works and ${restoreData.meetings.length} meetings.`;
+      const b=$('#doRestore');b.textContent='Yes, restore this backup';b.hidden=false;
+    }).catch(()=>{restoreData=null;$('#restoreMsg').textContent='That file is not a Noor Orders backup.';$('#doRestore').hidden=true});
+  }
+  else field(e);
+});
+
+document.addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=e.target, val=n=>f.elements.namedItem(n).value.trim(), err=t=>{$('.msg',f).textContent=t};
+  if(f.id==='newWork'){
+    if(!val('name')||!val('item'))return err('Enter the customer name and dress.');
+    const w={id:uid(),name:val('name'),phone:'',item:val('item'),date:val('date'),status:'New',measured:false,photo:'',materials:[],stitch:0,received:0,notes:''};
+    data.works.push(w);save();openId=w.id;go();
+  }else if(f.id==='newMat'){
+    const w=work(), m={id:uid(),name:val('name'),price:num(val('price')),m:num(val('m'))};
+    if(!m.name||!m.price||!m.m)return err('Enter the material name, price and metres.');
+    w.materials.push(m);save();refresh(w);f.reset();$('#live').textContent='₹0';err('');
+  }else if(f.id==='newMeet'){
+    if(!val('name')||!val('at'))return err('Enter the customer name, date and time.');
+    data.meetings.push({id:uid(),name:val('name'),at:val('at'),purpose:val('purpose'),done:false});save();render();
+  }else if(f.classList.contains('pay')){
+    const w=data.works.find(x=>x.id===f.dataset.id), a=num(val('amt'));
+    if(!a)return err('Enter the amount received.');
+    w.received=paise(w.received+a);save();render();
+  }
+});
+
+/* Refresh countdowns when the app is reopened, without wiping anything being typed. */
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden||openId)return;
+  if([...main.querySelectorAll('input:not([type=file]),textarea')].some(i=>i.value))return;
+  render();
+});
+
+render();
+if(loadError)header(loadError);
+})();
+</script>
+</body>
+</html>
